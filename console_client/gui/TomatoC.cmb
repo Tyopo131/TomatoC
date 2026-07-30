@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE cambalache-project SYSTEM "cambalache-project.dtd">
+<!-- Created with Cambalache 1.0.3 -->
+<cambalache-project version="1.0.0" target_tk="gtk-4.0">
+  <ui filename="TomatoC.ui" sha256="eec2e47adeeadbeaf1bb017b38d928fce51b43de3ba139aad2f33aa25880dd9c"/>
+</cambalache-project>

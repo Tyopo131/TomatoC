@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Created with Cambalache 1.0.3 -->
+<interface>
+  <!-- interface-name TomatoC.ui -->
+  <requires lib="gtk" version="4.12"/>
+  <object class="GtkApplicationWindow" id="main_window">
+    <child>
+      <object class="GtkBox">
+        <property name="spacing">1</property>
+        <child>
+          <object class="GtkScrolledWindow">
+            <property name="width-request">185</property>
+            <child>
+              <object class="GtkListBox" id="parts-list">
+                <child>
+                  <object class="GtkLabel">
+                    <property name="halign">center</property>
+                    <property name="label">No parts yet...</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="GtkBox">
+            <property name="margin-start">9</property>
+            <property name="orientation">vertical</property>
+            <child>
+              <object class="GtkBox">
+                <child>
+                  <object class="GtkImage">
+                    <property name="halign">start</property>
+                    <property name="icon-name">process-stop</property>
+                  </object>
+                </child>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox">
+                <property name="spacing">5</property>
+                <property name="valign">start</property>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="label">Rename part:</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkEntry" id="part_rename_field">
+                    <property name="hexpand">True</property>
+                    <property name="placeholder-text">New name...</property>
+                  </object>
+                </child>
+                <style>
+                  <class name="_"/>
+                </style>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>
